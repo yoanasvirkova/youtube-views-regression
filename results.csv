@@ -1,0 +1,5 @@
+"","RMSE","R2"
+"Baseline (mean)",1.986,0
+"Model 1: likes",1.223,0.621
+"Model 2: likes + comments",1.165,0.656
+"Model 3: full (+ category, country)",0.924,0.784
